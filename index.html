@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Eloisa Almeida Curvo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Menu de Navegação Superior Fixo -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <!-- Botão para troca de tema (Requisito opcional sugerido) -->
+                <li><button id="theme-toggle">Alternar Tema</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção Sobre Mim -->
+        <section id="sobre">
+            <h1>Eloisa Almeida Curvo</h1>
+            <p>Olá! Sou apaixonada por tecnologia e novos aprendizados.</p>
+            <p><strong>Meus Hobbies:</strong> Estudar, ler bons livros, apreciar um bom vinho e viajar pelo mundo.</p>
+        </section>
+
+        <!-- Seção Formação -->
+        <section id="formacao">
+            <h2>Minha Formação</h2>
+            <ul>
+                <li><strong>Curso:</strong> Graduação em [Seu Curso Aqui] - UNINTER</li>
+                <li><strong>Idiomas:</strong> Português (Nativo), Inglês (Básico/Intermediário)</li>
+                <li><strong>Outros:</strong> Fundamentos da Programação Web</li>
+            </ul>
+        </section>
+
+        <!-- Seção Portfólio -->
+        <section id="portfolio">
+            <h2>Meu Portfólio</h2>
+            <p>Confira alguns dos meus projetos realizados durante a graduação:</p>
+            <div class="projeto">
+                <a href="https://github.com" target="_blank">Projeto 01 - Nome do Projeto</a>
+            </div>
+        </section>
+
+        <!-- Seção Contato com Formulário -->
+        <section id="contato">
+            <h2>Entre em Contato</h2>
+            <form id="form-contato">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com">
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Sua mensagem aqui..."></textarea>
+
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 - Eloisa Almeida Curvo</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
